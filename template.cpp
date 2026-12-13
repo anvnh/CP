@@ -27,10 +27,7 @@ using namespace std;
 #define debug(...) fprintf(stderr, __VA_ARGS__), fflush(stderr)
 #define INF 0x3f3f3f3f
 
-void solve() {
-    int a;
-    cin >> a;
-}
+void solve() {}
 
 anvnh {
 #ifndef ONLINE_JUDGE
