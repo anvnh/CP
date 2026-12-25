@@ -5,9 +5,9 @@
 
 #include <bits/stdc++.h>
 using namespace std;
-#define fastio                                                                 \
-    ios_base::sync_with_stdio(0);                                              \
-    cin.tie(0);                                                                \
+#define fastio                    \
+    ios_base::sync_with_stdio(0); \
+    cin.tie(0);                   \
     cout.tie(0);
 #define anvnh signed main(void)
 #define ll long long
@@ -29,7 +29,8 @@ using namespace std;
 
 void solve() {}
 
-anvnh {
+anvnh
+{
 #ifndef ONLINE_JUDGE
     freopen("input", "r", stdin);
     freopen("output", "w", stdout);
@@ -37,7 +38,8 @@ anvnh {
     fastio int ntest;
     ntest = 1;
     // cin >> ntest;
-    while (ntest--) {
+    while (ntest--)
+    {
         clock_t z = clock();
         solve();
         debug("Total Time: %.7f\n", (double)(clock() - z) / CLOCKS_PER_SEC);
