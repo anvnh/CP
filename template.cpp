@@ -14,12 +14,7 @@ using namespace std;
 #define pb push_back
 #define fi first
 #define se second
-#define _for(i, a, b) for (int i = (a), _b = (b); i <= _b; ++i)
-#define rep(i, n) for (int i = 0, _n = (n); i < _n; ++i)
-#define MASK(i) (1LL << (i))
-#define BIT(x, i) (((x) >> (i)) & 1)
-#define SET_ON(x, i) ((x) | MASK(i))
-#define SET_OFF(x, i) ((x) & ~MASK(i))
+#define rep(i, a, b) for (int i = (a), _b = (b); i < _b; ++i)
 #define nl "\n"
 #define sz(x) (int)(x).size()
 #define all(x) begin(x), end(x)
@@ -27,7 +22,9 @@ using namespace std;
 #define debug(...) fprintf(stderr, __VA_ARGS__), fflush(stderr)
 #define INF 0x3f3f3f3f
 
-void solve() {}
+void solve()
+{
+}
 
 anvnh
 {
@@ -37,7 +34,7 @@ anvnh
 #endif
     fastio int ntest;
     ntest = 1;
-    // cin >> ntest;
+    cin >> ntest;
     while (ntest--)
     {
         clock_t z = clock();
